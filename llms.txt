@@ -2,8 +2,8 @@
 
 > Product-minded software engineer. I work directly with users to solve operational bottlenecks and ship the software they run on.
 
-- [Full Portfolio (Markdown)](https://waldemar.site/index.md): Complete background, experience, projects, and skills
-- [Website (HTML)](https://waldemar.site/): Web version of the portfolio
+- [Full Portfolio (Markdown)](https://joeri.fr/index.md): Complete background, experience, projects, and skills
+- [Website (HTML)](https://joeri.fr/): Web version of the portfolio
 - [GitHub](https://github.com/JoeriKaiser): Source code and open-source contributions
 - [LinkedIn](https://www.linkedin.com/in/joeri-kaiser): Professional background and network
 - [Email](mailto:joeri.waldemar@gmail.com): Direct contact
