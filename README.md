@@ -6,4 +6,4 @@ One self-contained `index.html`. No framework, no client-side scripts, no web fo
 
 After changing the hero, regenerate the social preview with `bun og.mjs`.
 
-Live at [waldemar.site](https://waldemar.site).
+Live at [joeri.fr](https://joeri.fr).

@@ -17,4 +17,4 @@ User-agent: CCBot
 Allow: /
 
 Content-Signal: search=yes, ai-input=yes, ai-train=no
-Sitemap: https://waldemar.site/sitemap.xml
+Sitemap: https://joeri.fr/sitemap.xml
