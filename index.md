@@ -4,7 +4,7 @@ Product-minded software engineer. I work directly with users to solve operationa
 
 Former bartender. I left the late closes behind and kept the habits: reading people, listening, staying calm when it's busy.
 
-- Email: joeri.waldemar@gmail.com
+- Email: hi@joeri.fr
 - GitHub: https://github.com/JoeriKaiser
 - LinkedIn: https://www.linkedin.com/in/joeri-kaiser
 - Location: France (open to remote)
