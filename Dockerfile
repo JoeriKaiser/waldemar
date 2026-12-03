@@ -6,7 +6,7 @@ RUN npx --yes html-validate@11.6.2 index.html \
   && html-minifier-terser index.html --collapse-whitespace --remove-comments --minify-css --output index.html \
   && node -e 'const z=require("zlib"),f=require("fs");for(const file of ["index.html","index.md","favicon.svg"]){const s=f.readFileSync(file);f.writeFileSync(file+".br",z.brotliCompressSync(s,{params:{[z.constants.BROTLI_PARAM_QUALITY]:11}}));f.writeFileSync(file+".gz",z.gzipSync(s,{level:9}));console.log(file,":",s.length,"B br:",f.statSync(file+".br").size,"B gz:",f.statSync(file+".gz").size,"B");}'
 
-FROM fholzer/nginx-brotli:latest@sha256:153cd9a75bcc929ef1569f20221578969cd92c335d609b3ce35650888a7b6bab
+FROM fholzer/nginx-brotli:latest@sha256:aa834f897d5532ea8241f726622587528afa444c3c90354c54714162ed04d738
 COPY nginx.conf /etc/nginx/nginx.conf
 COPY og.png /usr/share/nginx/html/og.png
 COPY --from=build /build/index.html /build/index.html.br /build/index.html.gz /usr/share/nginx/html/
